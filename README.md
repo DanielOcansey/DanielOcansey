@@ -1,19 +1,18 @@
 <h1 align="center">Hi 👋, I'm Daniel Ocansey</h1>
-<h3 align="center">Tech enthusiast and frontend developer building interactive, responsive web applications with Angular, React, jQuery, WordPress and Python scripting. I also have hands-on experience in cybersecurity and IT systems management, ensuring that the applications I build are secure and reliable.</h3>
+<h3 align="center">Frontend Developer | Cybersecurity Analyst </h3>
 
-- 🔭 I’m currently working on a personal website showcasing my projects and skills. [Personal website](https://danielocansey.com/)
+🔭 I’m currently working on a personal website showcasing my projects and skills. [Personal website](https://danielocansey.com/)
 
-- 🌱 I’m currently learning **Python – for scripting and backend development - Next.js – modern React framework - Tailwind CSS – for fast, responsive styling - Advanced JavaScript – DOM manipulation, animations, and performance optimization**
+🌱 I’m currently learning Python 
 
-- 👨‍💻 All of my projects are available at [https://danielocansey.com/projects](https://danielocansey.com/projects)
+👨‍💻 All of my projects are available at [https://danielocansey.com/projects](https://danielocansey.com/projects)
 
-- 📝 I regularly write articles on [https://danielocansey.com/blog](https://danielocansey.com/blog)
+📝 I regularly write articles on [https://danielocansey.com/blog](https://danielocansey.com/blog)
 
-- 💬 Ask me about **React, Angular, jQuery, Python, PHP, WordPress, frontend performance, cybersecurity practices**
+💬 Ask me about **React, Angular, jQuery, Python, PHP, WordPress, frontend performance, cybersecurity practices**
 
-- 📫 How to reach me **daniel@danielocansey.com**
+📫 How to reach me **daniel@danielocansey.com**
 
-- ⚡ Fun fact **I love turning complex designs into smooth, interactive websites — and I think I’m pretty funny along the way 😄**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
